@@ -78,4 +78,50 @@
 - 外観>テーマ編集で確認
 - 外観>テーマを開き、参照したいテーマにカーソルを合わせて「テーマ詳細」をクリック。ブラウザーのアドレスバーに表示されるthema=の文字列がそのテーマのディレクトリ名。cssのコメント欄のTemplete:の後ろに記載したディレクトリに対応する
 
+# Google Analyticator
+- Google アナリティクスの利用にはGoogle Analyticatorプラグインを利用。
+
+# 検索エンジン対策
+- [設定]>[表示設定]の[検索エンジンがサイトをインデックスできないようにする」のチェックを外す
+- Google XML Sitemapsプラグインを登録
+    - サイトマップを作成
+    - sitemap.xmlが生成される
+- [Google ウェブマスターツール](https://www.google.com/webmasters/tools/)にアクセス
+    - サイトを追加
+    - 所有者の証明
+    - サイトマップをクリック
+    - サイトマップの追加/テスト
+    - サイトマップを送信
+    - ページの更新
+    - サイトマップの確認
+
+# RSSの設定
+- Twenty ThirteenはあらかじめRSSが利用できる
+- [設定]>[表示設定]のRSS関連の設定を編集
+
+# ソーシャルメディアボタン
+- [WP Social Bookmarking Light]というプラグインを利用
+- インストールして有効
+- [設定]>[WP Social Bookmarking Light]を選択
+
+# 投稿をFacebookやTwitterに知らせる
+- IFTTTサービスを利用([https://ifttt.com/](https://ifttt.com/))
+- アカウントを作成
+- [My Recipes]
+- [Create a Recipe]>[This]
+- [Feed]>[New Feed Item]
+- サイトのRSSのURLをコピー&ペースト(サイトのURL/feed/)
+- 連携先のサービスにログインしておく
+- [That]をクリックして連携したい先のサービスを選択
+- [Connect]>[連携アプリを認証]>[Done]
+- [Continue to next step]
+- 各種情報を登録
+- [Post a tweet]
+- 右上のビーカーマークをクリックすると、ツイート内容を編集するためのメニューが表示されるのでツイートに含みたい情報を選択
+- [Create Action]>[Create Recipe]
+
+## 作成したRecipeの編集
+- My Recipesを選択して、編集したいRecipeの鉛筆マークをクリック
+
+
 
